@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savings Goal</title>
+    <link rel="icon" href="/CSS/images/icons/piggy-bank (1).png">
+    <link rel="stylesheet" href="/CSS/sidebar.css">
+    <link rel="stylesheet" href="/CSS/savings-goal.css">
+</head>
+<body>
+    <div id="layout">
+        <div class="sidebar">
+            <nav>
+                <ul class="sidebar-top">
+                    <div class="logo">
+                        <li>
+                            <button onclick="toggleSidebar()" id="toggleSidebar"><img src="/CSS/images/icons/menu.png" alt=""></button>
+                            <a href="/HTML/dashboard.html">SpendSense</a>
+                        </li>
+                    </div>
+                    <hr>
+                    <div class="menu">
+                        <li>
+                            <button data-target="/HTML/dashboard.html">
+                                <img src="/CSS/images/icons/home-circle.png" alt="">
+                                <a href="/HTML/dashboard.html">Dashboard</a>
+                            </button>
+                        </li>
+                        <li>
+                            <button data-target="/HTML/income-and-expense.html">
+                                <img src="/CSS/images/icons/income-and-expense.png" alt="">
+                                <a href="/HTML/income-and-expense.html">Income and Expense</a>
+                            </button>
+                        </li>
+                        <li>
+                            <button data-target="/HTML/savings-goal.html">
+                                <img src="/CSS/images/icons/piggy-bank.png" alt="">
+                                <a href="/HTML/savings-goal.html">Savings Goal</a>
+                            </button>
+                        </li>
+                        <li>
+                            <button data-target="/HTML/categories.html">
+                                <img src="/CSS/images/icons/chart-bar-big-columns.png" alt="">
+                                <a href="/HTML/categories.html">Categories</a>
+                            </button>
+                        </li>
+                    </div>
+                </ul>
+                <ul  class="lower-sidebar">
+                    <li>
+                        <button>
+                            <img src="/CSS/images/icons/settings.png" alt="">
+                            <a href="">Settings</a>
+                        </button>
+                    </li>
+                    <li class="no-hover">
+                        <button>
+                            <img src="/CSS/images/icons/dark-mode.png" alt="">
+                            <a href="">Dark Mode</a>
+                                <label class="switch">
+                                <input type="checkbox" id="darkToggle">
+                                <span class="slider-round"></span>
+                                </label>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div class="darken"></div>
+        <div class="savingsgoal">
+            <div class="two-icons">
+                <img src="/CSS/images/icons/notification.png" alt="">
+                <img src="/CSS/images/icons/user-profile.png" alt="">
+            </div>
+            <div class="container">
+                <div class="header">
+                    <p>Savings Goal</p>
+                </div>
+                    <div class="sg-con">
+                        <div class="input">
+                            <form id="goal-form">
+                                <input type="text" id="goal-name" placeholder="Goal Name">
+                                <input type="number" id="goal-amount" placeholder="Set Amount">
+                                <input type="button" value="Add Goal" id="add-goal-btn">
+                            </form>
+                        </div>
+                        <div id="goal-display"></div>
+                    </div>
+
+
+                <div class="history">
+                <p>History</p>
+                <hr>
+                </div>
+            </div>
+
+        </div>
+    </div>
+<script src="/JS/sidebar.js"></script>
+<script src="/JS/savings-goal.js"></script>
+</body>
+</html>

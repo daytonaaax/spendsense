@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="/CSS/registation.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1 class="header">SpendSense™</h1>
+        <h3 class="header">Make sense of every cent!</h3>
+        
+        <div class="wrapper">
+            <div class="logo">
+                
+            </div>
+            <div class="form-container">
+                <form autocomplete="off" class="form">
+                    <h3 class="title">Sign Up!</h3>
+                    <p class="subtitle">Create an account to get started.</p>
+                    <label>
+                        <input type="text" id="first-name" placeholder="First Name" required>
+                    </label>
+                    <label>
+                        <input type="text" placeholder="Last Name" required>
+                    </label>
+                    <label>
+                        <input type="email" placeholder="E-mail" required>
+                    </label>
+                    <label>
+                        <input type="password" placeholder="Password" class="confirmPass" required> 
+                    </label>
+                    <label>
+                        <input type="password" placeholder="Confirm Password" class="confirmPass2" required>
+                    </label>
+                    <label class="show-password">
+                        <input type="checkbox" onclick="showConfirmPassword(), showConfirmPassword2()"> <span class="show-pass">Show Password</span> 
+                    </label>
+                    <label>
+                        <button id="submit">Submit</button>
+                    </label>
+                    <label>
+                        <p class="login">Already have an account? <a href="/HTML/login.html">Login</a></p>
+                    </label>
+
+                </form>
+            </div>
+        </div>
+        <div class="tc">
+<!-- Trigger link -->
+<p class="terms-link">
+  <a href="#" onclick="openModal()" class="buttonn">View Terms and Conditions</a>
+</p>
+
+<!-- Modal -->
+<div id="termsModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h4 style="text-align: center; font-size: 30px;">Terms and Conditions</h4>
+    <div class="modal-text">
+      <p>
+      1. Effectiveness of Terms and Conditions<br>
+      These Terms and Conditions govern your access to and use of our personal finance management website. By using the SpendSense, you agree to comply with all terms stated here. These terms are effective upon your first use of the website and remain in effect while you continue to access or use our services. We may update these terms when necessary, and continued use of the site after changes means you accept the updated terms.<br><br>
+
+      2. Use of Services<br>
+      SpendSense is a web-based budget tracker meant for personal use. The website lets you:<br>
+      • Track daily, weekly, and monthly income and expenses<br>
+      • Use pre-made categories for better organization<br>
+      • Set and manage savings goals<br>
+      • Use a built-in calculator for computing expenses<br>
+      • Add financial notes on a static calendar (only for June 2025)<br>
+      • View budgeting tips and summaries of savings<br>
+      • Customize the interface using one of four themes, each available in light and dark mode.<br>
+      You agree not to use the website for anything illegal or harmful, and not to try to access parts of the website that aren’t meant for public use.<br><br>
+
+      3. Data and Privacy<br>
+      SpendSense only stores limited data in your browser’s local storage, such as your first name for greetings. Emails or passwords are not saved in this version. Your financial data stays in your local storage and is not shared with anyone. Please avoid sharing your device or browser with others if you want to keep your data private.<br><br>
+
+      4. Accuracy of Information<br>
+      The information shown on the site (like total money, category amounts, or savings) depends on what you input. SpendSense does not auto-correct or auto-fill any data, so it’s up to you to make sure the details are correct. The site helps you track your finances, but it does not guarantee results or savings.<br><br>
+
+      5. User Content<br>
+      All submissions made via the website (such as budgets, savings targets, income details, notes, etc.) are classified as user-generated content. SpendSense does not assert ownership but retains the authority to remove content that breaches platform guidelines or ethical standards (for instance, inappropriate messages entered in free-text areas).<br><br>
+
+      6. Prohibited Acts<br>
+      Users are strictly prohibited from:<br>
+      • Attempting to hack or crash the platform<br>
+      • Impersonating other users<br>
+      Violation of these rules will result in immediate suspension or termination of the user’s account.<br><br>
+
+      7. Changes to Term<br>
+      We maintain the authority to modify these terms to incorporate enhancements or feedback from users. Any modifications will be prominently displayed on the website. Continuing to use the site following these updates signifies acceptance of the revised terms.<br><br>
+
+      8. Termination<br>
+      We reserve the right to terminate user accounts that:<br>
+      • Violate these terms<br>
+      • Engage in the misuse of platform features<br>
+      • Disrupt the integrity or purpose of the website<br>
+      Terminated users will lose access to all personalized data.<br><br>
+
+      9. Contact<br>
+      For questions or concerns about these Terms and Conditions, please contact the project team at:<br>
+      dionesia.adao@cvsu.edu.ph<br>
+      louizajoy.beñares@cvsu.edu.ph<br>
+      meynardangelo.mojello@cvsu.edu.ph<br>
+      ghenly.tinapay@cvsu.edu.ph
+      </p>
+    </div>
+  </div>
+</div>
+
+        </div>
+    </div>
+<script src="/JS/registration.js"></script>
+</body>
+</html>

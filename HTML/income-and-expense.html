@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Income and Expense</title>
+    <link rel="icon" href="/CSS/images/icons/income-and-expense.png">
+    <link rel="stylesheet" href="/CSS/sidebar.css">
+    <link rel="stylesheet" href="/CSS/income-and-expense.css">
+</head>
+<body>
+     <div id="layout">
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+            <nav>
+                <ul class="sidebar-top">
+                    <div class="logo">
+                        <li>
+                            <button onclick="toggleSidebar()" id="toggleSidebar"><img src="/CSS/images/icons/menu.png" alt=""></button>
+                            <a href="/HTML/dashboard.html">SpendSense</a>
+                        </li>
+                    </div>
+                    <hr>
+                    <div class="menu">
+                        <li>
+                            <button data-target="/HTML/dashboard.html">
+                                <img src="/CSS/images/icons/home-circle.png" alt="">
+                                <a href="/HTML/dashboard.html">Dashboard</a>
+                            </button>
+                        </li>
+                        <li>
+                            <button data-target="/HTML/income-and-expense.html">
+                                <img src="/CSS/images/icons/wallet-alt.png" alt="">
+                                <a href="/HTML/income-and-expense.html">Income and Expense</a>
+                            </button>
+                        </li>
+                        <li>
+                            <button data-target="/HTML/savings-goal.html">
+                                <img src="/CSS/images/icons/piggy-bank (1).png" alt="">
+                                <a href="/HTML/savings-goal.html">Savings Goal</a>
+                            </button>
+                        </li>
+                        <li>
+                            <button data-target="/HTML/categories.html">
+                                <img src="/CSS/images/icons/chart-bar-big-columns.png" alt="">
+                                <a href="/HTML/categories.html">Categories</a>
+                            </button>
+                        </li>
+                    </div>
+                </ul>
+                <ul  class="lower-sidebar">
+                    <li>
+                        <button>
+                            <img src="/CSS/images/icons/settings.png" alt="">
+                            <a href="">Settings</a>
+                        </button>
+                    </li>
+                    <li class="no-hover">
+                        <button>
+                            <img src="/CSS/images/icons/dark-mode.png" alt="">
+                            <a href="">Dark Mode</a>
+                                <label class="switch">
+                                <input type="checkbox" id="darkToggle">
+                                <span class="slider-round"></span>
+                                </label>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div class="darken"></div>
+        <div class="income-expense">
+            <div class="two-icons">
+                <img src="/CSS/images/icons/notification.png" alt="">
+                <img src="/CSS/images/icons/user-profile.png" alt="">
+            </div>
+        <div class="container">
+            <div class="header">
+                <p>Income and Expense</p>
+            </div>
+
+            <div id="calculator">
+                <input type="text" placeholder="0" id="display">
+                <button onclick="clearDisplay()" class="operation">AC</button>
+                <button onclick="display('7')" class="number">7</button>
+                <button onclick="display('8')" class="number">8</button>
+                <button onclick="display('9')" class="number">9</button>
+                <button onclick="display('+')" class="operation">+</button>
+                <button onclick="display('4')" class="number">4</button>
+                <button onclick="display('5')" class="number">5</button>
+                <button onclick="display('6')" class="number">6</button>
+                <button onclick="display('-')" class="operation">-</button>
+                <button onclick="display('1')" class="number">1</button>
+                <button onclick="display('2')" class="number">2</button>
+                <button onclick="display('3')" class="number">3</button>
+                <button onclick="display('*')" class="operation">*</button>
+                <button onclick="backspace()">C</button>
+                <button onclick="display('0')" class="number">0</button>
+                <button onclick="calculate()" class="operation">=</button>
+                <button onclick="display('/')" class="operation">/</button>
+            </div>
+            
+            <div id="categories">
+                <p id="title">Categories</p>
+                <hr id="line">
+                <span class="header-io">Income</span>
+                <div class="income">
+                    <p id="items1" class="daily">
+                        <img src="/CSS/images/icons/plant-pot.png" alt="">
+                        Daily
+                    </p>
+                    <p id="items1" class="educ">
+                        <img src="/CSS/images/icons/book-heart.png" alt="">
+                        Education
+                    </p>
+                </div>
+                <span class="header-io">Expense</span>
+                <div class="expense">
+                    <p id="items" class="transpo">
+                        <img src="/CSS/images/icons/toy-car.png" alt="">
+                        Transportation
+                    </p>
+                    <p id="items" class="food">
+                        <img src="/CSS/images/icons/burger-alt.png" alt="">
+                        Food
+                    </p>
+                    <p id="items" class="daily-e">
+                        <img src="/CSS/images/icons/plant-pot.png" alt="">
+                        Daily
+                    </p>
+                    <p id="items" class="educ-e">
+                        <img src="/CSS/images/icons/book-heart.png" alt="">
+                        Education
+                    </p>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </div>
+
+<script src="/JS/income-and-expense.js"></script>
+<script src="/JS/storage.js"></script>
+<script src="/JS/sidebar.js"></script>
+</body>
+</html>

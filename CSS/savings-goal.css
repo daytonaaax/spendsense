@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #FBDBDFff;
+}
+
+.two-icons {
+    margin-top: 20px;
+}
+
+.layout{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+.savingsgoal {
+    position: absolute;
+    top: 0px;
+    right: 50px;
+    z-index: 0;
+}
+
+.sidebar.open ~ .savingsgoal{
+    z-index: -2;
+}
+
+.container {
+    display: grid;
+    grid-template-areas: 
+    "header header header"
+    "sg-con sg-con history"
+    "sg-con sg-con history";
+    width: 90vw;
+    height: 90vh;
+    padding: 60px;
+    gap: 20px;
+    justify-content: center;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 0fr 1fr 1fr;
+    overflow: hidden;
+}
+
+.header {
+    grid-area: header;
+    padding: 30px;
+}
+
+
+.header p {
+    font-size: 50px;
+    font-family: SFBold;
+}
+.sg-con {
+    grid-area: sg-con;
+    padding: 40px;
+    overflow: auto;
+    scrollbar-width: none;
+}
+
+.history {
+    grid-area: history;
+    padding: 20px;
+}
+
+.header, .sg-con, .history{
+    background-color: #FEF5F7ff;
+    border-radius: 20px;
+        border: 3px solid black;
+    box-shadow: 3px 3px 0px rgb(0, 0, 0);
+}
+
+body.dark-mode .header,
+body.dark-mode .sg-con,
+body.dark-mode .history{
+    background-color: rgb(80, 73, 76);
+}
+
+.sg-con input {
+    font-size: 40px;
+    border-radius: 20px;
+    border: none;
+    margin-bottom: 20px;
+    padding: 10px;
+    text-align: center;
+    overflow: hidden;
+        border: 3px solid black;
+
+}
+
+.input form {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    font-size: 30px;
+    font-family: SFMed;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.input input {
+    font-size: 20px;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+        border: 3px solid black;
+    box-shadow: 3px 3px 0px rgb(0, 0, 0);
+}
+
+.input input[type="text"],
+.input input[type="number"]{
+    width: 300px;
+    border: 3px solid black;
+    box-shadow: 3px 3px 0px rgb(0, 0, 0);
+}
+
+.goal {
+    background-color: #F0C9CFff;
+    padding: 30px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    font-size: 25px;
+    box-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+    font-family: SFMed;
+    transition: 0.5s;
+    border: 3px solid black;
+    box-shadow: 3px 3px 0px rgb(0, 0, 0);
+}
+
+body.dark-mode .goal{
+    background-color: rgb(223, 127, 141);
+}
+
+body.dark-mode .goal button,
+body.dark-mode input{
+    background-color: #ffdddd;
+}
+
+.goal button {
+    margin: 5px 5px 0 0;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: SFMed;
+    font-size: 15px;
+    transition: 0.5s;
+    border: 3px solid black;
+}
+
+.goal button:hover{
+    background-color: rgba(0, 0, 0, 0.233);
+        border: 3px solid black;
+    box-shadow: 3px 3px 0px rgb(0, 0, 0);
+}
+
+.goal progress {
+    width: 100%;
+    height: 20px;
+    margin-top: 5px;
+}
+
+
+.history hr{
+    border: 1px solid black;
+}
+
+body.dark-mode .history hr{
+    border: 1px solid rgb(255, 255, 255);
+}
+
+.history p {
+    font-family: SFMed;
+    font-size: 40px;
+    text-align: center;
+    padding-bottom: 10px;
+}

@@ -1,0 +1,328 @@
+@font-face {
+    font-family: SFReg;
+    src: url(/CSS/fonts/San-Francisco-Pro-Fonts-master/SF-Pro-Display-Regular.otf);
+}
+
+@font-face {
+    font-family: SFMed;
+    src: url(/CSS/fonts/San-Francisco-Pro-Fonts-master/SF-Pro-Display-Medium.otf);
+}
+
+@font-face {
+    font-family: SFBlack;
+    src: url(/CSS/fonts/San-Francisco-Pro-Fonts-master/SF-Pro-Display-Black.otf);
+}
+
+@font-face {
+    font-family: SFBold;
+    src: url(/CSS/fonts/San-Francisco-Pro-Fonts-master/SF-Pro-Display-Bold.otf);
+}
+
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+
+}
+
+.darken{
+    content: "";
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    visibility: hidden;
+    background-color: rgba(0, 0, 0, 0);
+    transition: 0.5s;
+    z-index: -1;
+    top: 0;
+}
+
+.darken.open{
+    background-color: #00000067;
+    visibility: visible;
+}
+
+body.dark-mode {
+    background-color: #1a171b;
+    color: rgb(255, 255, 255);
+
+}
+
+body.dark-mode .two-icons img{
+    filter: invert(100%);
+}
+
+.two-icons {
+    display: flex;
+    margin-left: 1550px;
+    overflow-x: hidden;
+    gap: 10px;
+}
+
+.two-icons img{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.sidebar.dark-mode{
+    background-color: #443f46;
+}
+.sidebar.open.dark-mode .logo li a,
+.sidebar.open.dark-mode .menu button a,
+.sidebar.open.dark-mode .lower-sidebar li a{
+    color: rgb(255, 255, 255);
+}
+
+.sidebar.dark-mode img{
+    filter: invert(100%);
+}
+
+.sidebar {
+    width: 100px;
+    height: 97.5vh;
+    background-color: #FEF5F7ff;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 10px;
+    overflow: hidden;
+    opacity: 1;
+    transition: all 0.2s;
+    border: 3px solid rgb(0, 0, 0);
+    box-shadow: 3px 3px 0px rgb(0, 0, 0);
+}
+
+
+
+.sidebar.open {
+    width: 350px;
+    overflow: hidden;
+}
+
+.sidebar .logo {
+    font-family: SFBold;
+}
+
+.sidebar .logo img {
+    width: 30px;
+    
+}
+
+.sidebar.open .logo li {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    font-size: 35px;
+}
+
+.sidebar .logo li a{
+    display: none;
+}
+
+.sidebar.open .logo li a {
+    color: rgb(0, 0, 0);
+    display: flex;
+}
+
+.sidebar .logo li{
+    list-style-type: none;
+}
+
+.sidebar .logo li a{
+    padding-left: 10px;
+}
+
+.sidebar .logo li button{
+    flex-shrink: 0;
+    border-radius: 10px ;
+    border: none;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    cursor: pointer;
+    transition: all 0.5s;
+    
+
+}
+
+.sidebar .logo li button:hover {
+    background-color: rgba(255, 255, 255, 0.116);
+    border: 3px solid rgb(0, 0, 0);
+    box-shadow: 3px 3px 0px rgb(0, 0, 0);
+}
+
+.sidebar a{
+    text-decoration: none;
+}
+
+.sidebar hr {
+    margin: 10px;
+}
+
+.sidebar.open .menu li{
+    display: flex;
+    list-style-type: none;
+    margin-bottom: 10px;
+}
+
+.sidebar .menu li{
+    display: flex;
+    list-style-type: none;
+    margin-bottom: 10px;
+}
+
+.sidebar.open .menu button{
+    font-family: SFReg;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    font-size: 25px;
+    border-style: none;
+    border-radius: 10px;
+    gap: 20px;
+    overflow: hidden;
+}
+
+.sidebar .menu button{
+    font-family: SFReg;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    font-size: 25px;
+    border-style: none;
+    border-radius: 10px;
+    background-color: transparent;
+    gap: 20px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.sidebar .menu button:hover{
+    background-color: rgba(255, 255, 255, 0.192);
+        border: 3px solid rgb(0, 0, 0);
+    box-shadow: 3px 3px 0px rgb(0, 0, 0);
+}
+
+.sidebar.open .menu button a{
+    display: flex;
+    font-family: SFReg;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    height: 60px;
+    font-size: 25px;
+    border-style: none;
+    border-radius: 10px;
+    gap: 20px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+}
+
+.sidebar .menu button a{
+    display: none;
+}
+
+.sidebar .menu button img{
+    padding-left: 15px;
+}
+
+.sidebar .lower-sidebar li{
+    display: flex;
+    list-style-type: none;
+    
+}
+
+.sidebar .lower-sidebar{
+    margin-top: 410px;
+}
+
+.sidebar .lower-sidebar li button{
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    padding-left: 10px;
+    height: 60px;
+    align-items: center;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: transparent;
+    
+}
+
+.sidebar .lower-sidebar button:hover{
+    background-color: rgb(158, 158, 158);
+}
+
+.sidebar .lower-sidebar li button img{
+    display: flex;
+    width: 30px;
+    height: 30px;
+}
+
+.sidebar .lower-sidebar li a{
+    display: none;
+}
+
+.sidebar.open .lower-sidebar li a{
+    display: flex;
+    font-size: 25px;
+    color: black;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+}
+
+.sidebar .lower-sidebar .switch{
+    display: none;
+}
+
+.sidebar.open .lower-sidebar .switch{
+    display: inline;
+}
+
+.no-hover button:hover {
+    background-color: transparent !important;
+}
+
+.switch {
+    position: relative;
+    background-color: rgb(177, 177, 177);
+    width: 70px;
+    height: 35px;
+    border-radius: 100px;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider-round {
+    position: absolute;
+    background-color: rgb(255, 255, 255);
+    width: 28px;
+    height: 28px;
+    border-radius: 100px;
+    top: 3px;
+    left: 5px;
+    transition: 0.4s;
+}
+
+input:checked + .slider-round {
+    transform: translateX(32px);
+    box-shadow: 0 0 30px white;
+}
+
+input:checked + .slider-round {
+    background-color: rgb(255, 255, 255);
+}
+
+
+.lower-sidebar li a{
+    font-family: SFMed;
+}
+

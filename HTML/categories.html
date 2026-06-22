@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories</title>
+    <link rel="icon" href="/CSS/images/icons/categories.png">
+    <link rel="stylesheet" href="/CSS/categories.css">
+    <link rel="stylesheet" href="/CSS/sidebar.css">
+</head>
+<body>
+    <div class="layout">
+                <!-- Sidebar -->
+
+        <div class="sidebar">
+            <nav>
+                <ul class="sidebar-top">
+                    <div class="logo">
+                        <li>
+                            <button onclick="toggleSidebar()" id="toggleSidebar"><img src="/CSS/images/icons/menu.png" alt=""></button>
+                            <a href="/HTML/dashboard.html">SpendSense</a>
+                        </li>
+                    </div>
+                    <hr>
+                    <div class="menu">
+                        <li>
+                            <button data-target="/HTML/dashboard.html">
+                                <img src="/CSS/images/icons/home-circle.png" alt="">
+                                <a href="/HTML/dashboard.html">Dashboard</a>
+                            </button>
+                        </li>
+                        <li>
+                            <button data-target="/HTML/income-and-expense.html">
+                                <img src="/CSS/images/icons/income-and-expense.png" alt="">
+                                <a href="/HTML/income-and-expense.html">Income and Expense</a>
+                            </button>
+                        </li>
+                        <li>
+                            <button data-target="/HTML/savings-goal.html">
+                                <img src="/CSS/images/icons/piggy-bank (1).png" alt="">
+                                <a href="/HTML/savings-goal.html">Savings Goal</a>
+                            </button>
+                        </li>
+                        <li>
+                            <button data-target="/HTML/categories.html">
+                                <img src="/CSS/images/icons/chart-bar-big-columns (1).png" alt="">
+                                <a href="/HTML/categories.html">Categories</a>
+                            </button>
+                        </li>
+                    </div>
+                </ul>
+                <ul  class="lower-sidebar">
+                    <li>
+                        <button>
+                            <img src="/CSS/images/icons/settings.png" alt="">
+                            <a href="">Settings</a>
+                        </button>
+                    </li>
+                    <li class="no-hover">
+                        <button>
+                            <img src="/CSS/images/icons/dark-mode.png" alt="">
+                            <a href="">Dark Mode</a>
+                                <label class="switch">
+                                <input type="checkbox" id="darkToggle">
+                                <span class="slider-round"></span>
+                                </label>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div class="darken"></div>
+        <div class="categories">
+            <div class="two-icons">
+                <img src="/CSS/images/icons/notification.png" alt="">
+                <img src="/CSS/images/icons/user-profile.png" alt="">
+            </div>
+            <div class="container">
+                <div class="header">
+                    <span>Categories</span>
+                </div>
+                <div class="ie-sg">
+                    <div class="income">
+                        <p class="header-c">Income</p>
+                        <div class="scroll-income">
+                            <p class="items-e">
+                                <span class="money">₱<span id="amount-de" class="dailyExpense">0</span></span>
+                                Daily
+                            </p>
+                            <p class="items-e">
+                                <span class="money">₱<span id="amount-ee" class="educExpense">0</span></span>
+                                Education
+                            </p>
+                        </div>
+                    </div>
+                    <div class="expense">
+                        <p class="header-c">Expense</p>
+                        <div class="scroll-expense">
+                            <p class="items">
+                                <span class="money">₱<span id="amount-ti" class="transpoIncome"></span></span>
+                                Transportation
+                            </p>
+                            <p class="items">
+                                <span class="money">₱<span id="amount-fi" class="foodIncome">0</span></span>
+                                Food
+                            </p>
+                            <p class="items">
+                                <span class="money">₱<span id="amount-ci" class="dailyIncome">0</span></span>
+                                Daily
+                            </p>
+                            <p class="items">
+                                <span class="money">₱<span id="amount-ei" class="educIncome">0</span></span>
+                                Education
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="history">
+                    <div class="header-history">
+                        <p>History</p>
+                        <hr>
+                    </div>
+                    <div class="dates-history">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+<script src="/JS/storage.js"></script>
+<script src="/JS/income-and-expense.js"></script>
+<script src="/JS/sidebar.js"></script>
+</body>
+</html>
